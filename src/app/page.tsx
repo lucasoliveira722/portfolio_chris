@@ -5,7 +5,8 @@ export default function Home() {
   return (
     <div>
       <Header />
-      <main>
+      {/* pb-20 adds padding to the bottom of the main content so it doesn't overlap with the fixed footer */}
+      <main className="pb-20">
         <p>
           Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptatum
           totam quam atque veritatis at sed fugiat perspiciatis aliquid iusto

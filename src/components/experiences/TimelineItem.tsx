@@ -2,7 +2,7 @@ export interface Experience {
   role: string
   company: string
   period: string
-  description: string
+  description: string[]
 }
 
 interface TimelineItemProps {
@@ -19,12 +19,19 @@ export default function TimelineItem({ experience, isLast }: TimelineItemProps) 
           <div className="w-px bg-[#333] flex-1 min-h-8 mt-1" />
         )}
       </div>
-      <div className="pb-8">
+      <div className="pb-12">
         <p className="text-white font-bold text-sm">{experience.role}</p>
         <p className="text-[#a78bfa] text-xs">
           {experience.company} · {experience.period}
         </p>
-        <p className="text-[#777] text-xs mt-1">{experience.description}</p>
+        <ul className="mt-2 flex flex-col gap-1">
+          {experience.description.map((point, i) => (
+            <li key={i} className="text-[#777] text-xs flex gap-2">
+              <span className="text-[#a78bfa] flex-shrink-0">·</span>
+              {point}
+            </li>
+          ))}
+        </ul>
       </div>
     </div>
   )

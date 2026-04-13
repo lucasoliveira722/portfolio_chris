@@ -6,19 +6,28 @@ const EXPERIENCES: Experience[] = [
     role: 'Senior SEO Strategist',
     company: 'Agency XYZ',
     period: '2022–present',
-    description: 'Led organic growth strategy for 12 clients, achieving an average +200% traffic increase.',
+    description: [
+      'Led organic growth strategy for 12 clients, achieving an average +200% traffic increase.',
+      'Coordinated cross-functional teams to align content, technical SEO, and link-building initiatives.',
+    ],
   },
   {
     role: 'Content Marketing Lead',
     company: 'Startup ABC',
     period: '2020–2022',
-    description: 'Built and managed content strategy from scratch, growing the blog to 50k monthly readers.',
+    description: [
+      'Built and managed content strategy from scratch, growing the blog to 50k monthly readers.',
+      'Hired and managed a team of 4 freelance writers and an in-house editor.',
+    ],
   },
   {
     role: 'SEO Analyst',
     company: 'Digital Agency DEF',
     period: '2018–2020',
-    description: 'Conducted keyword research, on-page optimization, and link building for e-commerce clients.',
+    description: [
+      'Conducted keyword research, on-page optimization, and link building for e-commerce clients.',
+      'Delivered monthly performance reports and recommendations to client stakeholders.',
+    ],
   },
 ]
 

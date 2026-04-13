@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bash:*)",
+      "Bash(ls -d .worktrees)",
+      "Bash(ls -d worktrees)",
+      "Bash(npm install:*)",
+      "Bash(npm test:*)",
+      "Bash(node -e \"const p = require\\('./node_modules/@testing-library/react/package.json'\\); console.log\\(p.version, p.peerDependencies\\)\")",
+      "Bash(node -e \"const p = require\\('./node_modules/jest/package.json'\\); console.log\\('jest:', p.version\\)\")",
+      "Bash(node -e \"const p = require\\('./node_modules/jest-environment-jsdom/package.json'\\); console.log\\('jest-environment-jsdom:', p.version\\)\")",
+      "Bash(node -e \"const p = require\\('./node_modules/@testing-library/jest-dom/package.json'\\); console.log\\('@testing-library/jest-dom:', p.version, 'peerDeps:', JSON.stringify\\(p.peerDependencies\\)\\)\")",
+      "Bash(node -e \"const p = require\\('./node_modules/next/package.json'\\); console.log\\('next:', p.version\\)\")",
+      "Bash(node -e \"try { const p = require\\('./node_modules/next/jest.js'\\); console.log\\('next/jest.js exists'\\) } catch\\(e\\) { console.log\\('ERROR:', e.message\\) }\")",
+      "Bash(npx jest:*)",
+      "Bash(node -e \"const p = require\\('./node_modules/jest/package.json'\\); console.log\\('jest engines:', p.engines\\)\")",
+      "Bash(node -e \"const p = require\\('./node_modules/@types/jest/package.json'\\); console.log\\('@types/jest:', p.version\\)\")",
+      "Bash(node -e ':*)",
+      "Bash(echo \"Exit code: $?\")",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(npm run:*)",
+      "Bash(git check-ignore:*)",
+      "Bash(git worktree:*)",
+      "Bash(grep:*)",
+      "Bash(ls:*)"
+    ]
+  }
+}

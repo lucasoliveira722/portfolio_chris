@@ -10,7 +10,7 @@ export default function CTAButton({ label, href, target }: CTAButtonProps) {
       href={href}
       target={target}
       rel={target === '_blank' ? 'noopener noreferrer' : undefined}
-      className="inline-block bg-[#6ee7b7] text-[#0f0f0f] text-xs font-bold uppercase tracking-widest px-6 py-3"
+      className="inline-block bg-[#a78bfa] text-[#0f0f0f] text-xs font-bold uppercase tracking-widest px-6 py-3"
     >
       {label}
     </a>

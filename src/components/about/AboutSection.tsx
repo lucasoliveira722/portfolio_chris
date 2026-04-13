@@ -9,7 +9,7 @@ export default function AboutSection() {
     <section className="bg-[#0f0f0f] px-8 py-16">
       <div className="flex flex-col md:flex-row gap-10 items-start">
         {/* Left: photo placeholder — replace src with next/image + real photo when available */}
-        <div className="flex-shrink-0 border-l-2 border-[#6ee7b7] pl-2">
+        <div className="flex-shrink-0 border-l-2 border-[#a78bfa] pl-2">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="https://cataas.com/cat/black"
